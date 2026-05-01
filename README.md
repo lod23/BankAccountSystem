@@ -51,4 +51,4 @@ Requires a C++17 compiler and CMake. Open the project in **CLion** and click the
 
 ## Author
 
-Tolu — CSCI 311, Spring 2026
+Tolu Adeola — CSCI 311, Spring 2026
